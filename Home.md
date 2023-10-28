@@ -1,1 +1,2 @@
-Welcome to the repository-template-go wiki!
+
+Welcome to the $REPO wiki!
